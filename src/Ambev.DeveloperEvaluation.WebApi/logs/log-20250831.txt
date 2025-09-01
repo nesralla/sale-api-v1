@@ -107,3 +107,4 @@
 2025-08-31 20:26:20.118 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.js - 200 null application/javascript;charset=utf-8 2.3006ms
 2025-08-31 20:26:20.345 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
 2025-08-31 20:26:20.468 -03:00 [INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 122.5245ms
+2025-08-31 21:42:12.880 -03:00 [INF] Microsoft.Hosting.Lifetime Application is shutting down...

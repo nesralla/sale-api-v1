@@ -1,0 +1,90 @@
+# Arquivos e pastas a serem ignorados no build do Docker
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de build
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Arquivos de teste
+tests/
+**/test/
+**/tests/
+**/*.Tests/
+**/*.Test/
+
+# Arquivos de configuração local
+appsettings.Development.json
+appsettings.Local.json
+*.Development.json
+
+# Arquivos de documentação
+README.md
+*.md
+docs/
+
+# Arquivos de controle de versão
+.git/
+.gitignore
+.gitattributes
+
+# Arquivos de Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Arquivos temporários
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos de log
+logs/
+*.log
+
+# Arquivos de coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Arquivos de NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Arquivos de Node.js (se houver)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de Python (se houver)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
